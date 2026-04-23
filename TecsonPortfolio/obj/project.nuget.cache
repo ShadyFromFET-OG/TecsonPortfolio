@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "n+8yekfadZ4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Administrator\\Downloads\\TecsonPortfolioLegit-main\\TecsonPortfolio\\TecsonPortfolio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.7\\microsoft.aspnetcore.app.internal.assets.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

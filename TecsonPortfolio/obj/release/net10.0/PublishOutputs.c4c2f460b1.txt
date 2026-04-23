@@ -1,0 +1,7 @@
+C:\Users\Administrator\Downloads\TecsonPortfolioLegit-main\TecsonPortfolio\TecsonPortfolio.exe
+C:\Users\Administrator\Downloads\TecsonPortfolioLegit-main\TecsonPortfolio\appsettings.Development.json
+C:\Users\Administrator\Downloads\TecsonPortfolioLegit-main\TecsonPortfolio\appsettings.json
+C:\Users\Administrator\Downloads\TecsonPortfolioLegit-main\TecsonPortfolio\TecsonPortfolio.dll
+C:\Users\Administrator\Downloads\TecsonPortfolioLegit-main\TecsonPortfolio\TecsonPortfolio.runtimeconfig.json
+C:\Users\Administrator\Downloads\TecsonPortfolioLegit-main\TecsonPortfolio\TecsonPortfolio.pdb
+C:\Users\Administrator\Downloads\TecsonPortfolioLegit-main\TecsonPortfolio\TecsonPortfolio.deps.json
